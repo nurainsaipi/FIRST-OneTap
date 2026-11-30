@@ -4,7 +4,7 @@
 
 > An Integrated Emergency Reporting and Response Management System Based on Android & Web
 
-FIRST is a real-time emergency management platform that connects citizens reporting emergencies with three emergency response agencies: **Police, Hospitals, and Fire Departments** — supported by a web-based Command Center for cross-agency coordination.
+FIRST is a real-time emergency management platform that connects citizens reporting emergencies with three emergency response agencies: **Police, Hospitals, and Fire Departments** - supported by a web-based Command Center for cross-agency coordination.
 
 ---
 
@@ -13,7 +13,7 @@ FIRST is a real-time emergency management platform that connects citizens report
 ### Android App (Citizen Application)
 
 - Emergency incident reporting based on multiple categories: Fire, Crime, Traffic Accidents, Medical Emergencies, and Disasters.
-- **Emergency SOS** — a one-tap feature to instantly submit an emergency report with GPS location.
+- **Emergency SOS** - a one-tap feature to instantly submit an emergency report with GPS location.
 - Upload photo evidence directly using the device camera.
 - Verified reporter verification.
 - Real-time emergency report status tracking.
@@ -183,10 +183,10 @@ All rights reserved by KuatKuat'Teams.
 
 | Name | Student ID | Role & Responsibilities |
 |---|---|---|
-| **Rizkha Ramadhani Hafifah** | CIT/2025 | IoT Development — responsible for IoT-related development and implementation. |
-| **Nur’ain Muzdalifah Saipi** | CIT/2025 | Full-Stack Developer — responsible for Android application and Web Dashboard development, including system integration. |
-| **Fina Maulida** | CIT/2025 | Data Management — responsible for data collection, organization, and analysis. |
-| **Oca Arya Darma** | CIT/2025 | Product Ideation & UI/UX Design — responsible for feature development concepts, product ideas, and interface design. |
+| **Rizkha Ramadhani Hafifah** | CIT/2025 | IoT Development - responsible for IoT-related development and implementation. |
+| **Nur’ain Muzdalifah Saipi** | CIT/2025 | Full-Stack Developer - responsible for Android application and Web Dashboard development, including system integration. |
+| **Fina Maulida** | CIT/2025 | Data Management - responsible for data collection, organization, and analysis. |
+| **Oca Arya Darma** | CIT/2025 | Product Ideation & UI/UX Design - responsible for feature development concepts, product ideas, and interface design. |
 
 ---
 
