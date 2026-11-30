@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FIRST</string>
+    <string name="brand_subtitle">FAST INTEGRATED RESPONSE &amp; SAFETY TEAM</string>
+    <string name="rapid_response_network">RAPID RESPONSE NETWORK</string>
+    <string name="triage_ops_live">TRIAGE OPS LIVE</string>
+    <string name="network_active">NETWORK ACTIVE</string>
+    <string name="live_dispatch">LIVE-DISPATCH</string>
+    <string name="triage_ready_network">TRIAGE READY NETWORK</string>
+    <string name="first_response">FIRST RESPONSE</string>
+
+    <!-- Phase 3: SOS Flow -->
+    <string name="sos_badge_active">PANGGILAN DARURAT OTOMATIS AKTIF</string>
+    <string name="sos_unit_seconds">DETIK</string>
+    <string name="sos_title">Konfirmasi Sinyal SOS</string>
+    <string name="sos_desc_format">Mengirim lokasi dan laporan darurat ke Dispatcher Siaga FIRST serta kontak darurat terdaftar dalam %d detik.</string>
+    <string name="sos_gps_label">Koordinat Presisi GPS</string>
+    <string name="sos_gps_accuracy_high">Akurasi tinggi ± %d meter</string>
+    <string name="sos_gps_accuracy_neutral">Akurasi ± %d meter</string>
+    <string name="sos_gps_unavailable">Lokasi belum tersedia</string>
+    <string name="sos_dispatcher_label">Dispatcher Terpadu</string>
+    <string name="sos_dispatcher_val">Dispatcher FIRST</string>
+    <string name="sos_signal_mode_label">Moda Sinyal &amp; Audit</string>
+    <string name="sos_signal_mode_val">Data dikirim lewat koneksi internet</string>
+    <string name="sos_warning_text">Jangan batalkan jika Anda sedang dalam kondisi bahaya nyata.</string>
+    <string name="sos_btn_connecting">Menghubungi Dispatcher...</string>
+    <string name="sos_btn_sending">Mengirim sinyal...</string>
+    <string name="sos_btn_success">Sinyal SOS terkirim ke Dispatcher FIRST (%s)</string>
+    <string name="sos_btn_offline">Tidak ada koneksi. Sinyal tersimpan dan dikirim saat online</string>
+    <string name="sos_btn_cancel">Batalkan Sinyal SOS (Batal)</string>
+    <string name="sos_btn_call_112">Telepon 112</string>
+    <string name="sos_btn_track">Lacak Penanganan Sinyal →</string>
+
+    <!-- Phase 3: Report Wizard -->
+    <string name="wizard_title">Form Laporan Darurat First</string>
+    <string name="wizard_step_format">Langkah %d dari 4</string>
+    <string name="wizard_banner_title">Respons Cepat Tanggap</string>
+    <string name="wizard_banner_desc">Lengkapi detail untuk tindakan cepat tim lapangan</string>
+    <string name="wizard_banner_tag">SIAGA</string>
+    <string name="wizard_step1_title">1. Pilih Kategori Insiden</string>
+    <string name="wizard_required">Wajib diisi</string>
+    <string name="cat_traffic">Kecelakaan</string>
+    <string name="cat_medical">Darurat Medis</string>
+    <string name="cat_fire">Kebakaran</string>
+    <string name="cat_crime">Kejahatan / Kriminal</string>
+    <string name="cat_disaster">Bencana Alam</string>
+    <string name="cat_other">Lainnya</string>
+    <string name="wizard_step2_title">2. Deskripsi Situasi</string>
+    <string name="wizard_speech_hint">Bisa bicara langsung</string>
+    <string name="wizard_desc_hint">Ceritakan situasi yang terjadi secara singkat dan jelas (min. 10 karakter)...</string>
+    <string name="wizard_listening">Mendengarkan...</string>
+    <string name="wizard_speech_unavailable">Pengenalan suara tidak tersedia di perangkat ini.</string>
+    <string name="wizard_step3_title">3. Foto / Video Kejadian</string>
+    <string name="wizard_media_count_format">%d/3 Unggah</string>
+    <string name="wizard_upload_btn">Ambil / Unggah\nMaks 3 berkas</string>
+    <string name="wizard_media_disclaimer">Unggah media ke server hadir di fase berikutnya. Untuk sekarang hanya jumlah lampiran yang ikut tercatat.</string>
+    <string name="wizard_step4_title">4. Lokasi Insiden</string>
+    <string name="wizard_location_detected">Lokasi Terdeteksi</string>
+    <string name="wizard_change_location">Ubah di Peta →</string>
+    <string name="wizard_ambulance_toggle_title">Butuh Ambulans Cepat?</string>
+    <string name="wizard_ambulance_toggle_desc">Prioritas dispatch paramedis ke TKP</string>
+    <string name="wizard_encryption_notice">Laporan dikirim melalui koneksi internet ke Dispatcher FIRST.</string>
+    <string name="wizard_btn_next">Lanjut</string>
+    <string name="wizard_btn_back">Kembali</string>
+    <string name="wizard_btn_submit">Kirim Laporan Darurat</string>
+    <string name="wizard_btn_submitting">Mengirim Laporan...</string>
+    <string name="wizard_discard_title">Batalkan Pembuatan Laporan?</string>
+    <string name="wizard_discard_msg">Data yang telah diisi akan hilang jika Anda keluar sekarang.</string>
+    <string name="wizard_discard_yes">Ya, Batalkan</string>
+    <string name="wizard_discard_no">Lanjutkan Isi</string>
+
+    <!-- Phase 3: Location Picker -->
+    <string name="picker_title">Pilih Lokasi Gawat Darurat</string>
+    <string name="picker_search_hint">Cari jalan, gedung, atau area...</string>
+    <string name="picker_pin_hint">Tahan &amp; Geser Pin untuk Sesuaikan</string>
+    <string name="picker_sheet_title">Konfirmasi Titik Lokasi</string>
+    <string name="picker_sheet_sub">Pastikan pin berada tepat pada tempat insiden</string>
+    <string name="picker_accuracy_high">Akurasi Tinggi (±%dm)</string>
+    <string name="picker_accuracy_medium">Akurasi Sedang (±%dm)</string>
+    <string name="picker_accuracy_low">Akurasi Rendah (±%dm)</string>
+    <string name="picker_landmark_format">Patokan: %s</string>
+    <string name="picker_coord_format">Koordinat: %1$.5f° S, %2$.5f° E</string>
+    <string name="picker_note_hint">Tambah Catatan Akses Gedung/Pintu</string>
+    <string name="picker_optional">Opsi Tambahan</string>
+    <string name="picker_btn_my_location">Gunakan Lokasi Saya</string>
+    <string name="picker_btn_confirm">Konfirmasi Lokasi</string>
+    <string name="picker_map_key_missing">Peta Google Maps tidak dapat dimuat (API Key belum dikonfigurasi). Gunakan pencarian teks atau koordinat saat ini.</string>
+
+    <!-- Phase 3: Report Tracking -->
+    <string name="track_title">Pelacakan Laporan First</string>
+    <string name="track_live_banner">Pembaruan Langsung • Sinkronisasi Sinyal Aktif</string>
+    <string name="track_stepper_title">Tahapan Penanganan</string>
+    <string name="track_step_format">Langkah %d dari 6</string>
+    <string name="track_step_1">Terkirim</string>
+    <string name="track_step_1_sub">Laporan masuk ke sistem pusat FIRST.</string>
+    <string name="track_step_2">Dalam Verifikasi</string>
+    <string name="track_step_2_sub">Dispatcher mengecek koordinat dan keaslian laporan.</string>
+    <string name="track_step_3">Diverifikasi</string>
+    <string name="track_step_3_sub">Laporan dinyatakan valid oleh petugas.</string>
+    <string name="track_step_3_note">Terverifikasi belum berarti bantuan sudah dikirim. Petugas sedang memetakan unit terdekat.</string>
+    <string name="track_step_4">Bantuan Dikoordinasikan</string>
+    <string name="track_step_4_sub">Menghubungi unit tanggap darurat terdekat.</string>
+    <string name="track_step_5">Dalam Penanganan</string>
+    <string name="track_step_5_sub">Petugas meluncur dan beroperasi di lokasi kejadian.</string>
+    <string name="track_step_6">Selesai</string>
+    <string name="track_step_6_sub">Penanganan selesai dan laporan ditutup.</string>
+    <string name="track_state_active">Aktif</string>
+    <string name="track_state_waiting">Menunggu</string>
+    <string name="track_state_queue">Antrean</string>
+    <string name="track_state_final">Tahap Akhir</string>
+    <string name="track_rejected_title">Laporan Ditolak / Dibatalkan</string>
+    <string name="track_awaiting_title">Menunggu Informasi Tambahan</string>
+    <string name="track_awaiting_msg">Petugas dispatcher sedang meninjau. Harap bersiap jika dispatcher menghubungi nomor Anda.</string>
+    <string name="track_dispatcher_default">Command Center FIRST</string>
+    <string name="track_dispatcher_sub">Desk Penanganan Darurat Terpadu</string>
+    <string name="track_btn_call_dispatcher">Hubungi Dispatcher</string>
+    <string name="track_call_disclaimer">Seluruh panggilan darurat direkam untuk jaminan kecepatan respon dan keselamatan publik.</string>
+    <string name="track_guidance_title">Panduan Lapangan Darurat</string>
+    <string name="track_guidance_generic">Tetap berada di area aman. Jangan memindahkan korban cedera leher atau tulang belakang kecuali terdapat bahaya kebakaran langsung.</string>
+    <string name="track_btn_share">Bagikan Status Pelacakan</string>
+    <string name="track_btn_home">Kembali ke Beranda</string>
+
+    <!-- Phase 3: AI Analysis Demo -->
+    <string name="ai_banner_demo">DEMO - Analisis AI belum aktif, data di bawah hanyalah contoh</string>
+    <string name="ai_title">Analisis AI Insiden (Demo)</string>
+    <string name="ai_card_title">Ekstraksi &amp; Klasifikasi Objek</string>
+    <string name="ai_detected_objects">Objek Terdeteksi:</string>
+    <string name="ai_obj_1">• Sepeda motor rebah (High Confidence 94%)</string>
+    <string name="ai_obj_2">• Kerumunan warga di trotoar (88%)</string>
+    <string name="ai_obj_3">• Bekas rem / jejak tabrakan jalanan (76%)</string>
+    <string name="ai_recommended_category">Kategori Rekomendasi:</string>
+    <string name="ai_category_val">Kecelakaan Lalu Lintas (Tingkat Keyakinan 92%)</string>
+    <string name="ai_urgency_level">Tingkat Kegawatan (Triage):</string>
+    <string name="ai_urgency_low">Rendah</string>
+    <string name="ai_urgency_med">Sedang</string>
+    <string name="ai_urgency_high">Tinggi</string>
+    <string name="ai_suggested_units">Saran Unit Tanggap:</string>
+    <string name="ai_units_val">1x Unit Paramedis Cepat, 1x Patroli Pengatur Lalu Lintas</string>
+    <string name="ai_disclaimer">Hasil ekstraksi computer vision ini adalah simulasi antarmuka dan belum terhubung ke inferensi model cloud.</string>
+
+    <!-- Phase 3: Splash Screen -->
+    <string name="splash_tagline">Sistem Respons Darurat &amp; Pelaporan Insiden Cepat</string>
+    <string name="splash_uplink">MENYIAPKAN UPLINK AMAN</string>
+    <string name="splash_security_encryption">Enskripsi Data End-to-End Aktif</string>
+    <string name="splash_security_triage">Triage Darurat Otomatis Siap</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Beranda</string>
+    <string name="nav_tracking">Pelacakan</string>
+    <string name="nav_reports">Laporan</string>
+    <string name="nav_profile">Profil</string>
+
+    <!-- Profile Screen -->
+    <string name="profile_title">PROFIL WARGA</string>
+    <string name="profile_role_citizen">Warga Terdaftar</string>
+    <string name="profile_network_online_title">UPLINK JARINGAN AKTIF</string>
+    <string name="profile_network_online_sub">Terhubung ke Jaringan FIRST</string>
+    <string name="profile_citizen_id_format">ID Warga: %s</string>
+    <string name="profile_network_offline_title">UPLINK JARINGAN OFFLINE</string>
+    <string name="profile_network_offline_sub">Antrean offline lokal siap</string>
+    <string name="profile_stats_reports_filed">Laporan Terkirim</string>
+    <string name="profile_stats_verified_rate">Tingkat Verifikasi</string>
+    <string name="profile_stats_fast_sos">Mode SOS Cepat</string>
+    <string name="profile_contacts_header">Kontak Darurat</string>
+    <string name="profile_contacts_empty">Belum ada kontak darurat</string>
+    <string name="profile_btn_add_contact">+ Tambah Kontak Darurat</string>
+    <string name="profile_medical_header">TELEMETRI MEDIS PENTING</string>
+    <string name="profile_sos_settings_header">Pengaturan SOS &amp; Penugasan</string>
+    <string name="profile_gps_broadcast_title">Siaran Telemetri GPS Otomatis</string>
+    <string name="profile_gps_broadcast_desc">Kirim pin lokasi langsung saat pemicu panik SOS aktif</string>
+    <string name="profile_biometric_lockout_title">Kunci SOS Cepat Biometrik</string>
+    <string name="profile_biometric_lockout_desc">Cegah pembatalan tidak disengaja tanpa verifikasi</string>
+    <string name="profile_sos_countdown_title">Timer Hitung Mundur SOS</string>
+    <string name="profile_notification_header">Preferensi Notifikasi</string>
+    <string name="profile_hazard_sirens_title">Sirine &amp; Peringatan Bahaya Area</string>
+    <string name="profile_hazard_sirens_desc">Siaran peringatan pertahanan sipil lokal</string>
+    <string name="profile_vibration_override_title">Bypass Suara &amp; Getaran</string>
+    <string name="profile_vibration_override_desc">Bypass mode hening/DND untuk peringatan Merah</string>
+    <string name="profile_language_header">Preferensi Bahasa</string>
+    <string name="profile_language_title">Bahasa Aplikasi</string>
+    <string name="profile_language_desc">Pilih bahasa tampilan antarmuka</string>
+    <string name="profile_language_val_indo">Bahasa Indonesia</string>
+    <string name="profile_language_val_eng">English</string>
+    <string name="profile_security_header">Keamanan &amp; Kepatuhan</string>
+    <string name="profile_biometric_auth_title">Autentikasi Biometrik</string>
+    <string name="profile_biometric_auth_desc">Verifikasi sesi sidik jari / wajah</string>
+    <string name="profile_privacy_standards_title">Standar Privasi Data &amp; Keselamatan</string>
+    <string name="profile_privacy_standards_desc">Protokol darurat perlindungan warga ISO-9001</string>
+    <string name="profile_status_compliant">Sesuai Standar ✓</string>
+    <string name="profile_btn_logout">Keluar dari Jaringan</string>
+    <string name="profile_logout_confirm_title">Keluar dari Jaringan</string>
+    <string name="profile_logout_confirm_msg">Apakah Anda yakin ingin memutuskan sesi dari Jaringan Tanggap Darurat FIRST?</string>
+    <string name="profile_logout_btn_confirm">Keluar</string>
+    <string name="profile_btn_cancel">Batal</string>
+    <string name="profile_btn_save">Simpan</string>
+    <string name="profile_lang_picker_title">Pilih Bahasa / Select Language</string>
+    <string name="profile_lang_changed_id">Bahasa berhasil diubah ke Bahasa Indonesia</string>
+    <string name="profile_lang_changed_en">Language successfully changed to English</string>
+    <string name="profile_state_active">Aktif</string>
+    <string name="profile_state_off">Nonaktif</string>
+    <string name="profile_state_available">Tersedia &gt;</string>
+    <string name="profile_state_not_enrolled">Belum terdaftar &gt;</string>
+    <string name="profile_state_not_supported">Tidak didukung &gt;</string>
+    <string name="profile_blood_format">Golongan Darah: %1$s • %2$s</string>
+    <string name="profile_seconds_format">%d Detik &gt;</string>
+    <string name="profile_edit_dialog_title">Edit Profil Keselamatan</string>
+    <string name="profile_edit_dialog_sub">Perbarui identitas, kontak, dan riwayat medis darurat</string>
+    <string name="profile_edit_name_label">Nama Lengkap</string>
+    <string name="profile_edit_name_hint">Masukkan nama lengkap</string>
+    <string name="profile_edit_phone_label">Nomor Telepon</string>
+    <string name="profile_edit_phone_hint">contoh: 0812-3456-7890</string>
+    <string name="profile_edit_address_label">Alamat Rumah</string>
+    <string name="profile_edit_address_hint">contoh: Jl. Sudirman No. 45, Jakarta</string>
+    <string name="profile_edit_blood_label">Golongan Darah</string>
+    <string name="profile_edit_blood_hint">contoh: O+, A-, B+, AB+</string>
+    <string name="profile_edit_medical_label">Kondisi Medis &amp; Alergi</string>
+    <string name="profile_edit_medical_hint">contoh: Asma, Diabetes, Alergi Penisilin</string>
+    <string name="profile_edit_btn_save">Simpan Perubahan</string>
+    <string name="profile_edit_btn_cancel">Batal</string>
+    <string name="profile_edit_name_empty">Nama lengkap tidak boleh kosong</string>
+    <string name="profile_edit_success">Profil keselamatan berhasil diperbarui</string>
+
+    <!-- Home Screen -->
+    <string name="home_greeting_morning">Selamat pagi</string>
+    <string name="home_greeting_afternoon">Selamat siang</string>
+    <string name="home_greeting_evening">Selamat malam</string>
+</resources>

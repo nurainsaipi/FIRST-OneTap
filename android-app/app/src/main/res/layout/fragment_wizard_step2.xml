@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="vertical"
+        android:paddingHorizontal="20dp"
+        android:paddingVertical="16dp">
+
+        <!-- Title Row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:fontFamily="sans-serif-bold"
+                android:text="@string/wizard_step2_title"
+                android:textColor="@color/text_primary"
+                android:textSize="16sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-medium"
+                android:text="@string/wizard_speech_hint"
+                android:textColor="@color/primary_blue"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <!-- Big Description Card -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_rounded_card"
+            android:padding="16dp">
+
+            <EditText
+                android:id="@+id/etWizardDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_toStartOf="@+id/btnWizardMic"
+                android:background="@null"
+                android:fontFamily="sans-serif"
+                android:gravity="top|start"
+                android:hint="@string/wizard_desc_hint"
+                android:inputType="textMultiLine|textCapSentences"
+                android:lineSpacingExtra="4dp"
+                android:minLines="6"
+                android:textColor="@color/text_primary"
+                android:textColorHint="@color/text_muted"
+                android:textSize="14sp" />
+
+            <!-- Mic Button Top-Right of Card -->
+            <FrameLayout
+                android:id="@+id/btnWizardMic"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:layout_alignParentEnd="true"
+                android:layout_alignParentTop="true"
+                android:background="@drawable/bg_pill_blue"
+                android:clickable="true"
+                android:focusable="true">
+
+                <ImageView
+                    android:id="@+id/ivWizardMicIcon"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="Speech to text"
+                    android:src="@drawable/ic_mic" />
+            </FrameLayout>
+
+            <!-- Active Speech Recognition Pill (Bottom of Card) -->
+            <LinearLayout
+                android:id="@+id/layoutSpeechRecognitionActive"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/etWizardDescription"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_info_box_blue"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="8dp"
+                android:visibility="gone">
+
+                <ImageView
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:contentDescription="Listening"
+                    android:src="@drawable/ic_mic"
+                    app:tint="@color/primary_blue" />
+
+                <TextView
+                    android:id="@+id/tvSpeechPartialResult"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:layout_weight="1"
+                    android:ellipsize="end"
+                    android:fontFamily="sans-serif-medium"
+                    android:maxLines="1"
+                    android:text="@string/wizard_listening"
+                    android:textColor="@color/primary_blue"
+                    android:textSize="12sp" />
+
+                <ImageView
+                    android:id="@+id/btnStopSpeech"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:background="?android:attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="Stop listening"
+                    android:src="@drawable/ic_close"
+                    app:tint="@color/text_muted" />
+            </LinearLayout>
+
+        </RelativeLayout>
+
+        <!-- Speech Note & Character Validation Status -->
+        <TextView
+            android:id="@+id/tvDescCharCounter"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:fontFamily="sans-serif"
+            android:gravity="end"
+            android:text="0/10 karakter minimum"
+            android:textColor="@color/text_muted"
+            android:textSize="11.5sp" />
+
+        <TextView
+            android:id="@+id/tvSpeechDisclaimer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:fontFamily="sans-serif"
+            android:text="Pengenalan suara diproses langsung melalui sistem pengenal suara di perangkat Anda."
+            android:textColor="@color/text_muted"
+            android:textSize="11.5sp" />
+
+    </LinearLayout>
+
+</ScrollView>

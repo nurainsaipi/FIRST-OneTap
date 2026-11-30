@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/layoutBottomNavContainer"
+    android:layout_width="match_parent"
+    android:layout_height="64dp"
+    android:background="@drawable/bg_bottom_nav"
+    android:elevation="8dp"
+    android:gravity="center_vertical"
+    android:orientation="horizontal">
+
+    <!-- Tab 1: Home -->
+    <LinearLayout
+        android:id="@+id/navTabHome"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="?android:attr/selectableItemBackground"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <ImageView
+            android:id="@+id/navIconHome"
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:contentDescription="Home"
+            android:src="@drawable/ic_nav_home" />
+
+        <TextView
+            android:id="@+id/navLabelHome"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+            android:fontFamily="sans-serif"
+            android:text="Home"
+            android:textColor="@color/bottom_nav_inactive"
+            android:textSize="11sp" />
+    </LinearLayout>
+
+    <!-- Tab 2: Tracking -->
+    <LinearLayout
+        android:id="@+id/navTabTracking"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="?android:attr/selectableItemBackground"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <ImageView
+            android:id="@+id/navIconTracking"
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:contentDescription="Tracking"
+            android:src="@drawable/ic_nav_tracking" />
+
+        <TextView
+            android:id="@+id/navLabelTracking"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+            android:fontFamily="sans-serif"
+            android:text="Tracking"
+            android:textColor="@color/bottom_nav_inactive"
+            android:textSize="11sp" />
+    </LinearLayout>
+
+    <!-- Tab 3: Reports -->
+    <LinearLayout
+        android:id="@+id/navTabReports"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="?android:attr/selectableItemBackground"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <ImageView
+            android:id="@+id/navIconReports"
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:contentDescription="Reports"
+            android:src="@drawable/ic_nav_reports" />
+
+        <TextView
+            android:id="@+id/navLabelReports"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+            android:fontFamily="sans-serif"
+            android:text="Reports"
+            android:textColor="@color/bottom_nav_inactive"
+            android:textSize="11sp" />
+    </LinearLayout>
+
+    <!-- Tab 4: Profile -->
+    <LinearLayout
+        android:id="@+id/navTabProfile"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="?android:attr/selectableItemBackground"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <ImageView
+            android:id="@+id/navIconProfile"
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:contentDescription="Profile"
+            android:src="@drawable/ic_nav_profile" />
+
+        <TextView
+            android:id="@+id/navLabelProfile"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+            android:fontFamily="sans-serif"
+            android:text="Profile"
+            android:textColor="@color/bottom_nav_inactive"
+            android:textSize="11sp" />
+    </LinearLayout>
+</LinearLayout>

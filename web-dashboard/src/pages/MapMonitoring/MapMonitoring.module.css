@@ -1,0 +1,248 @@
+.mapPage {
+  position: relative;
+  width: 100%;
+  height: calc(100vh - var(--header-height) - 48px);
+  display: flex;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  background: #090f1d;
+}
+
+.mapCanvas {
+  flex: 1;
+  position: relative;
+  background-color: #0d152a;
+  overflow: hidden;
+}
+
+/* Google Maps Container */
+.googleMapContainer {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+/* Map Status Overlays */
+.mapStatusOverlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 8;
+  background: rgba(11, 19, 41, 0.92);
+  backdrop-filter: blur(4px);
+  padding: 24px;
+}
+
+.statusAlert {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+  max-width: 420px;
+  background: #111a33;
+  border: 1px solid #233355;
+  border-radius: 12px;
+  padding: 24px;
+  color: #f8fafc;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+.statusAlert h4 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.statusAlert p {
+  font-size: 0.8125rem;
+  color: #94a3b8;
+  line-height: 1.5;
+}
+
+.emptyGpsNotice {
+  position: absolute;
+  top: 72px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(11, 19, 41, 0.88);
+  border: 1px solid #1e293b;
+  backdrop-filter: blur(8px);
+  padding: 8px 18px;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  color: #cbd5e1;
+  z-index: 6;
+  pointer-events: none;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+}
+
+/* Tactical Header */
+.tacticalHeader {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  right: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 10;
+  pointer-events: none;
+}
+
+.tacticalHeader > * {
+  pointer-events: auto;
+}
+
+.hudBadge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(9, 15, 36, 0.88);
+  border: 1px solid var(--border);
+  padding: 6px 14px;
+  border-radius: 9999px;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  color: var(--accent-teal);
+  letter-spacing: 0.05em;
+  backdrop-filter: blur(6px);
+}
+
+.dotPulse {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent-teal);
+  box-shadow: 0 0 8px var(--accent-teal);
+  animation: pulse 1s infinite ease-in-out;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.4; transform: scale(0.8); }
+}
+
+.filterGroup {
+  display: flex;
+  gap: 8px;
+}
+
+.mapFooter {
+  position: absolute;
+  bottom: 12px;
+  left: 16px;
+  right: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.6875rem;
+  color: #94a3b8;
+  pointer-events: none;
+  font-family: monospace;
+  z-index: 10;
+}
+
+/* Floating Side Panel */
+.sidePanel {
+  width: 360px;
+  height: 100%;
+  border-radius: 0;
+  border-top: none;
+  border-bottom: none;
+  border-right: none;
+  background: rgba(13, 21, 48, 0.94);
+  backdrop-filter: blur(12px);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  z-index: 15;
+  overflow-y: auto;
+}
+
+@media (max-width: 900px) {
+  .sidePanel {
+    display: none;
+  }
+}
+
+.panelHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.panelHeader h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.incidentDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.detailRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.code {
+  font-family: monospace;
+  font-weight: 700;
+  font-size: 0.8125rem;
+  color: var(--accent-teal);
+}
+
+.detailAddress {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: #fff;
+  margin-top: 8px;
+  line-height: 1.4;
+}
+
+.statusBox {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+  background: var(--bg-input);
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+}
+
+.descBox {
+  margin-top: 12px;
+}
+
+.metaRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-top: 10px;
+}
+
+.emptyPrompt {
+  padding: 48px 16px;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.8125rem;
+}

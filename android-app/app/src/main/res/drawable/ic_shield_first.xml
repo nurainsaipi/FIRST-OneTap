@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Blue Rounded Shield Base -->
+    <path
+        android:fillColor="#1E60F9"
+        android:pathData="M24,4 C33,4 40,8 40,16 C40,29 32,39 24,44 C16,39 8,29 8,16 C8,8 15,4 24,4 Z" />
+    <!-- White Safety / Emergency Medical Cross -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M21,14 h6 v7 h7 v6 h-7 v7 h-6 v-7 h-7 v-6 h7 Z" />
+    <!-- Center Dot/Ring Accent -->
+    <path
+        android:fillColor="#1E60F9"
+        android:pathData="M24,22 a2.5,2.5 0 1,0 0.001,0 Z" />
+</vector>

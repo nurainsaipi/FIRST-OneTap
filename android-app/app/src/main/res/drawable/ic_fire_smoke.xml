@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="28dp"
+    android:height="28dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Flame / Fire -->
+    <path
+        android:strokeColor="#2563EB"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M12,2 C12,6 8,8 8,13 C8,17 11,21 16,21 C20,21 21,17 21,14 C21,10 18,7 18,7 C18,7 16,9 15,10 C14,8 14,4 12,2 Z" />
+</vector>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-bold"
+        android:text="Contact Name"
+        android:textColor="@color/text_primary"
+        android:textSize="12sp" />
+
+    <EditText
+        android:id="@+id/etDialogContactName"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="4dp"
+        android:background="@drawable/bg_rounded_input"
+        android:fontFamily="sans-serif"
+        android:hint="e.g. Sarah Morgan"
+        android:inputType="textPersonName"
+        android:paddingHorizontal="12dp"
+        android:textColor="@color/text_primary"
+        android:textSize="13sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:fontFamily="sans-serif-bold"
+        android:text="Relationship / Title"
+        android:textColor="@color/text_primary"
+        android:textSize="12sp" />
+
+    <EditText
+        android:id="@+id/etDialogContactRelationship"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="4dp"
+        android:background="@drawable/bg_rounded_input"
+        android:fontFamily="sans-serif"
+        android:hint="e.g. Spouse, Primary Care, Parent, Friend"
+        android:inputType="textCapWords"
+        android:paddingHorizontal="12dp"
+        android:textColor="@color/text_primary"
+        android:textSize="13sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:fontFamily="sans-serif-bold"
+        android:text="Phone Number"
+        android:textColor="@color/text_primary"
+        android:textSize="12sp" />
+
+    <EditText
+        android:id="@+id/etDialogContactPhone"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="4dp"
+        android:background="@drawable/bg_rounded_input"
+        android:fontFamily="sans-serif"
+        android:hint="+1 (555) 987-6543"
+        android:inputType="phone"
+        android:paddingHorizontal="12dp"
+        android:textColor="@color/text_primary"
+        android:textSize="13sp" />
+
+    <CheckBox
+        android:id="@+id/cbDialogContactPrimary"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:buttonTint="@color/primary_blue"
+        android:fontFamily="sans-serif"
+        android:text="Designate as Primary Emergency Contact"
+        android:textColor="@color/text_secondary"
+        android:textSize="12sp" />
+
+</LinearLayout>

@@ -1,0 +1,102 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Helper functions
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function getUserData() {
+      return get(/databases/$(database)/documents/units/$(request.auth.uid)).data;
+    }
+
+    function hasUnitProfile() {
+      return isAuthenticated() && (
+        exists(/databases/$(database)/documents/units/$(request.auth.uid)) ||
+        request.auth.token.role != null ||
+        request.auth.token.email in [
+          'admin@first.emergency.id',
+          'polisi@first.emergency.id',
+          'rumahsakit@first.emergency.id',
+          'damkar@first.emergency.id'
+        ]
+      );
+    }
+
+    function userRole() {
+      return request.auth.token.role != null ? request.auth.token.role :
+        exists(/databases/$(database)/documents/units/$(request.auth.uid)) ? getUserData().role :
+        (request.auth.token.email == 'admin@first.emergency.id' ? 'super_admin' :
+         request.auth.token.email == 'polisi@first.emergency.id' ? 'police' :
+         request.auth.token.email == 'rumahsakit@first.emergency.id' ? 'hospital' :
+         request.auth.token.email == 'damkar@first.emergency.id' ? 'fire_department' : null);
+    }
+
+    function isSuperAdmin() {
+      return isAuthenticated() && (
+        userRole() == 'super_admin' ||
+        request.auth.token.email == 'admin@first.emergency.id'
+      );
+    }
+
+    function isUnitRole(role) {
+      return isAuthenticated() && userRole() == role;
+    }
+
+    // Fungsi canReadReport sesuai spesifikasi
+    function canReadReport() {
+      return isSuperAdmin()
+        || (
+          hasUnitProfile()
+          && 'targetAgencies' in resource.data
+          && resource.data.targetAgencies is list
+          && userRole() in resource.data.targetAgencies
+        );
+    }
+
+    // Rules for 'reports' collection
+    match /reports/{reportId} {
+      // Read:
+      // - Menggunakan fungsi canReadReport() untuk memeriksa targetAgencies atau Super Admin
+      // - Warga (pelapor) dapat membaca laporan buatannya sendiri
+      allow read: if isAuthenticated() && (
+        canReadReport() ||
+        resource.data.reporterUid == request.auth.uid
+      );
+
+      // Create: Diizinkan untuk pengguna terotentikasi (warga/petugas)
+      allow create: if isAuthenticated();
+
+      // Update & Delete: Super Admin atau penanganan unit terkait
+      allow update: if isAuthenticated() && (
+        canReadReport()
+      );
+
+      allow delete: if isSuperAdmin();
+    }
+
+    // Rules for 'report_assignments' collection
+    match /report_assignments/{assignmentId} {
+      allow read: if isAuthenticated() && (
+        isSuperAdmin() ||
+        resource.data.agency == userRole()
+      );
+
+      allow create: if isAuthenticated();
+
+      allow update: if isAuthenticated() && (
+        isSuperAdmin() ||
+        resource.data.agency == userRole()
+      );
+
+      allow delete: if isSuperAdmin();
+    }
+
+    // Rules for 'units' collection
+    match /units/{unitId} {
+      allow read: if isAuthenticated();
+      allow write: if isSuperAdmin();
+    }
+  }
+}

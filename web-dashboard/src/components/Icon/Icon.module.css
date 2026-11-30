@@ -1,0 +1,45 @@
+.iconTile {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: all 0.15s ease;
+}
+
+.blue {
+  background: rgba(91, 140, 255, 0.14);
+  color: #5b8cff;
+}
+
+.amber {
+  background: #2a2110;
+  color: #fbbf24;
+}
+
+.green {
+  background: #0c2019;
+  color: #34d399;
+}
+
+.red {
+  background: #2a1414;
+  color: #f87171;
+}
+
+.orange {
+  background: #2a1814;
+  color: #fb923c;
+}
+
+.purple {
+  background: rgba(168, 85, 247, 0.14);
+  color: #c084fc;
+}
+
+.slate {
+  background: rgba(148, 163, 184, 0.12);
+  color: #94a3b8;
+}

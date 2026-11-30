@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Permissions for Firebase, Network Telemetry and SOS Haptics -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+    <!-- Queries for Speech Recognition & Media Services -->
+    <queries>
+        <intent>
+            <action android:name="android.speech.RecognitionService" />
+        </intent>
+        <intent>
+            <action android:name="android.speech.action.RECOGNIZE_SPEECH" />
+        </intent>
+    </queries>
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.FIRST">
+
+        <!-- FileProvider for camera captures without CAMERA permission -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+        <!-- Splash Screen (Application Launcher) -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.FIRST.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Onboarding Screen -->
+        <activity
+            android:name=".ui.onboarding.OnboardingActivity"
+            android:exported="false"
+            android:theme="@style/Theme.FIRST" />
+
+        <!-- Login Screen -->
+        <activity
+            android:name=".ui.auth.LoginActivity"
+            android:exported="false"
+            android:theme="@style/Theme.FIRST"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Register Screen -->
+        <activity
+            android:name=".ui.auth.RegisterActivity"
+            android:exported="false"
+            android:theme="@style/Theme.FIRST"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Home Dashboard -->
+        <activity
+            android:name=".ui.home.HomeActivity"
+            android:exported="false"
+            android:theme="@style/Theme.FIRST" />
+
+        <!-- Reports Screen -->
+        <activity
+            android:name=".ui.report.ReportsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.FIRST" />
+
+        <!-- Tracking / Notification Timeline Screen -->
+        <activity
+            android:name=".ui.tracking.TrackingActivity"
+            android:exported="false"
+            android:theme="@style/Theme.FIRST" />
+
+        <!-- Profile Screen -->
+        <activity
+            android:name=".ui.profile.ProfileActivity"
+            android:exported="false"
+            android:theme="@style/Theme.FIRST" />
+
+        <!-- SOS Confirmation Screen -->
+        <activity
+            android:name=".ui.sos.SosConfirmActivity"
+            android:exported="false"
+            android:theme="@style/Theme.FIRST" />
+
+        <!-- Report Tracking Timeline Screen (Phase 3) -->
+        <activity
+            android:name=".ui.tracking.ReportTrackingActivity"
+            android:exported="false"
+            android:theme="@style/Theme.FIRST" />
+
+        <!-- Emergency Report Wizard Activity (Phase 3) -->
+        <activity
+            android:name=".ui.report.wizard.ReportWizardActivity"
+            android:exported="false"
+            android:theme="@style/Theme.FIRST"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Location Picker Activity (Phase 3) -->
+        <activity
+            android:name=".ui.report.LocationPickerActivity"
+            android:exported="false"
+            android:theme="@style/Theme.FIRST"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- AI Analysis Demo Activity (Phase 3) -->
+        <activity
+            android:name=".ui.tracking.AiAnalysisActivity"
+            android:exported="false"
+            android:theme="@style/Theme.FIRST" />
+
+        <!-- Main Activity fallback -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>

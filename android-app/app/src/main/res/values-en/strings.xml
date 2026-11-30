@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FIRST</string>
+    <string name="brand_subtitle">FAST INTEGRATED RESPONSE &amp; SAFETY TEAM</string>
+    <string name="rapid_response_network">RAPID RESPONSE NETWORK</string>
+    <string name="triage_ops_live">TRIAGE OPS LIVE</string>
+    <string name="network_active">NETWORK ACTIVE</string>
+    <string name="live_dispatch">LIVE-DISPATCH</string>
+    <string name="triage_ready_network">TRIAGE READY NETWORK</string>
+    <string name="first_response">FIRST RESPONSE</string>
+
+    <!-- Phase 3: SOS Flow -->
+    <string name="sos_badge_active">AUTOMATED EMERGENCY CALL ACTIVE</string>
+    <string name="sos_unit_seconds">SECONDS</string>
+    <string name="sos_title">Confirm SOS Distress Signal</string>
+    <string name="sos_desc_format">Broadcasting location and distress dispatch to FIRST Command Center and registered emergency contacts in %d seconds.</string>
+    <string name="sos_gps_label">GPS Precision Coordinates</string>
+    <string name="sos_gps_accuracy_high">High precision ± %d meters</string>
+    <string name="sos_gps_accuracy_neutral">Precision ± %d meters</string>
+    <string name="sos_gps_unavailable">Location pending acquisition</string>
+    <string name="sos_dispatcher_label">Integrated Dispatch</string>
+    <string name="sos_dispatcher_val">FIRST Central Dispatcher</string>
+    <string name="sos_signal_mode_label">Signal Mode &amp; Audit</string>
+    <string name="sos_signal_mode_val">Transmitted over authenticated uplink</string>
+    <string name="sos_warning_text">Do not abort if you are facing genuine, immediate danger.</string>
+    <string name="sos_btn_connecting">Connecting to Dispatcher...</string>
+    <string name="sos_btn_sending">Broadcasting distress signal...</string>
+    <string name="sos_btn_success">Distress signal received by FIRST Dispatcher (%s)</string>
+    <string name="sos_btn_offline">No network connection. Signal queued and will sync once online</string>
+    <string name="sos_btn_cancel">Cancel Distress Signal (Abort)</string>
+    <string name="sos_btn_call_112">Emergency Dial 112</string>
+    <string name="sos_btn_track">Track Incident Response →</string>
+
+    <!-- Phase 3: Report Wizard -->
+    <string name="wizard_title">First Emergency Report Form</string>
+    <string name="wizard_step_format">Step %d of 4</string>
+    <string name="wizard_banner_title">Rapid Field Response</string>
+    <string name="wizard_banner_desc">Provide details for swift field dispatch and containment</string>
+    <string name="wizard_banner_tag">ALERT</string>
+    <string name="wizard_step1_title">1. Select Incident Category</string>
+    <string name="wizard_required">Required</string>
+    <string name="cat_traffic">Traffic Accident</string>
+    <string name="cat_medical">Medical Emergency</string>
+    <string name="cat_fire">Fire Hazard</string>
+    <string name="cat_crime">Crime / Security</string>
+    <string name="cat_disaster">Natural Disaster</string>
+    <string name="cat_other">Other Incident</string>
+    <string name="wizard_step2_title">2. Situation Description</string>
+    <string name="wizard_speech_hint">Voice input available</string>
+    <string name="wizard_desc_hint">Describe the incident briefly and clearly (min. 10 characters)...</string>
+    <string name="wizard_listening">Listening...</string>
+    <string name="wizard_speech_unavailable">Voice recognition is unavailable on this device.</string>
+    <string name="wizard_step3_title">3. Incident Photos / Media</string>
+    <string name="wizard_media_count_format">%d/3 Uploads</string>
+    <string name="wizard_upload_btn">Take / Attach\nMax 3 files</string>
+    <string name="wizard_media_disclaimer">Server media upload is active. Attachment counts and evidence links are registered with dispatch.</string>
+    <string name="wizard_step4_title">4. Incident Location</string>
+    <string name="wizard_location_detected">Location Detected</string>
+    <string name="wizard_change_location">Adjust on Map →</string>
+    <string name="wizard_ambulance_toggle_title">Request Fast Paramedic Unit?</string>
+    <string name="wizard_ambulance_toggle_desc">Priority dispatch ambulance to scene</string>
+    <string name="wizard_encryption_notice">Report transmitted securely to FIRST Dispatch Command.</string>
+    <string name="wizard_btn_next">Next</string>
+    <string name="wizard_btn_back">Back</string>
+    <string name="wizard_btn_submit">Submit Emergency Report</string>
+    <string name="wizard_btn_submitting">Transmitting Report...</string>
+    <string name="wizard_discard_title">Discard Report Draft?</string>
+    <string name="wizard_discard_msg">Entered incident details will be lost if you leave now.</string>
+    <string name="wizard_discard_yes">Yes, Discard</string>
+    <string name="wizard_discard_no">Continue Form</string>
+
+    <!-- Phase 3: Location Picker -->
+    <string name="picker_title">Select Emergency Coordinates</string>
+    <string name="picker_search_hint">Search street, landmark, or area...</string>
+    <string name="picker_pin_hint">Hold &amp; Drag Pin to Adjust</string>
+    <string name="picker_sheet_title">Confirm Location Point</string>
+    <string name="picker_sheet_sub">Ensure pin is positioned directly at the incident site</string>
+    <string name="picker_accuracy_high">High Accuracy (±%dm)</string>
+    <string name="picker_accuracy_medium">Medium Accuracy (±%dm)</string>
+    <string name="picker_accuracy_low">Low Accuracy (±%dm)</string>
+    <string name="picker_landmark_format">Landmark: %s</string>
+    <string name="picker_coord_format">Coordinates: %1$.5f° S, %2$.5f° E</string>
+    <string name="picker_note_hint">Add Access / Gate Notes</string>
+    <string name="picker_optional">Optional</string>
+    <string name="picker_btn_my_location">Use My Current Location</string>
+    <string name="picker_btn_confirm">Confirm Coordinates</string>
+    <string name="picker_map_key_missing">Google Maps failed to load. Use manual search or current telemetry.</string>
+
+    <!-- Phase 3: Report Tracking -->
+    <string name="track_title">First Incident Tracking</string>
+    <string name="track_live_banner">Live Updates • Active Telemetry Synchronized</string>
+    <string name="track_stepper_title">Incident Response Stages</string>
+    <string name="track_step_format">Step %d of 6</string>
+    <string name="track_step_1">Submitted</string>
+    <string name="track_step_1_sub">Report registered in FIRST central triage.</string>
+    <string name="track_step_2">In Verification</string>
+    <string name="track_step_2_sub">Dispatcher verifying coordinates and authenticity.</string>
+    <string name="track_step_3">Verified</string>
+    <string name="track_step_3_sub">Incident verified by emergency dispatch.</string>
+    <string name="track_step_3_note">Verified indicates authenticity. Dispatchers are mapping nearest available units.</string>
+    <string name="track_step_4">Dispatch Coordinated</string>
+    <string name="track_step_4_sub">Nearest response units notified and routed.</string>
+    <string name="track_step_5">In Progress</string>
+    <string name="track_step_5_sub">First responders on scene and executing mitigation.</string>
+    <string name="track_step_6">Resolved</string>
+    <string name="track_step_6_sub">Incident resolved and ticket closed.</string>
+    <string name="track_state_active">Active</string>
+    <string name="track_state_waiting">Pending</string>
+    <string name="track_state_queue">Queued</string>
+    <string name="track_state_final">Final</string>
+    <string name="track_rejected_title">Report Rejected / Aborted</string>
+    <string name="track_awaiting_title">Awaiting Additional Telemetry</string>
+    <string name="track_awaiting_msg">Dispatcher is reviewing details. Please stay reachable if contact is required.</string>
+    <string name="track_dispatcher_default">FIRST Central Command</string>
+    <string name="track_dispatcher_sub">Integrated Emergency Dispatch Desk</string>
+    <string name="track_btn_call_dispatcher">Call Dispatcher</string>
+    <string name="track_call_disclaimer">All emergency calls are recorded for response speed and public safety assurance.</string>
+    <string name="track_guidance_title">Field Emergency Guidelines</string>
+    <string name="track_guidance_generic">Stay in a secure zone. Do not move individuals with neck or spinal trauma unless imminent fire threatens.</string>
+    <string name="track_btn_share">Share Tracking Status</string>
+    <string name="track_btn_home">Back to Home</string>
+
+    <!-- Phase 3: AI Analysis Demo -->
+    <string name="ai_banner_demo">DEMO - AI Analysis is in simulation mode, data below is illustrative</string>
+    <string name="ai_title">Incident AI Analysis (Demo)</string>
+    <string name="ai_card_title">Object Extraction &amp; Classification</string>
+    <string name="ai_detected_objects">Detected Objects:</string>
+    <string name="ai_obj_1">• Overturned motorcycle (High Confidence 94%)</string>
+    <string name="ai_obj_2">• Pedestrian gathering on walkway (88%)</string>
+    <string name="ai_obj_3">• Skid marks / street impact trace (76%)</string>
+    <string name="ai_recommended_category">Recommended Category:</string>
+    <string name="ai_category_val">Traffic Collision (Confidence Level 92%)</string>
+    <string name="ai_urgency_level">Urgency Level (Triage):</string>
+    <string name="ai_urgency_low">Low</string>
+    <string name="ai_urgency_med">Medium</string>
+    <string name="ai_urgency_high">High</string>
+    <string name="ai_suggested_units">Suggested Response Units:</string>
+    <string name="ai_units_val">1x Rapid Paramedic Unit, 1x Traffic Patrol</string>
+    <string name="ai_disclaimer">Computer vision results are an interface simulation and are not currently connected to live cloud inference.</string>
+
+    <!-- Phase 3: Splash Screen -->
+    <string name="splash_tagline">Emergency Response &amp; Rapid Incident Reporting System</string>
+    <string name="splash_uplink">ESTABLISHING SECURE UPLINK</string>
+    <string name="splash_security_encryption">End-to-End Data Encryption Active</string>
+    <string name="splash_security_triage">Automated Emergency Triage Ready</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_tracking">Tracking</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Profile Screen -->
+    <string name="profile_title">CITIZEN PROFILE</string>
+    <string name="profile_role_citizen">Registered Citizen</string>
+    <string name="profile_network_online_title">NETWORK UPLINK ACTIVE</string>
+    <string name="profile_network_online_sub">Connected to FIRST Network</string>
+    <string name="profile_citizen_id_format">Citizen ID: %s</string>
+    <string name="profile_network_offline_title">NETWORK UPLINK OFFLINE</string>
+    <string name="profile_network_offline_sub">Local offline queue ready</string>
+    <string name="profile_stats_reports_filed">Reports Filed</string>
+    <string name="profile_stats_verified_rate">Verified Rate</string>
+    <string name="profile_stats_fast_sos">Fast SOS Mode</string>
+    <string name="profile_contacts_header">Emergency Contacts</string>
+    <string name="profile_contacts_empty">No emergency contacts registered</string>
+    <string name="profile_btn_add_contact">+ Add Emergency Contact</string>
+    <string name="profile_medical_header">CRITICAL MEDICAL TELEMETRY</string>
+    <string name="profile_sos_settings_header">SOS &amp; Dispatch Settings</string>
+    <string name="profile_gps_broadcast_title">Automated GPS Telemetry Broadcast</string>
+    <string name="profile_gps_broadcast_desc">Broadcast live pins during active SOS panic trigger (Native GPS in Phase 3)</string>
+    <string name="profile_biometric_lockout_title">Biometric Quick SOS Lockout</string>
+    <string name="profile_biometric_lockout_desc">Prevent accidental cancellation without verification (Enforced with hardware)</string>
+    <string name="profile_sos_countdown_title">SOS Countdown Timer</string>
+    <string name="profile_notification_header">Notification Preferences</string>
+    <string name="profile_hazard_sirens_title">Area Hazard Sirens &amp; Alerts</string>
+    <string name="profile_hazard_sirens_desc">Local civil defense broadcasts</string>
+    <string name="profile_vibration_override_title">Vibration &amp; Sound Override</string>
+    <string name="profile_vibration_override_desc">Bypass Silent/DND for Red alerts</string>
+    <string name="profile_language_header">Language Preferences</string>
+    <string name="profile_language_title">App Language</string>
+    <string name="profile_language_desc">Select interface display language</string>
+    <string name="profile_language_val_indo">Bahasa Indonesia</string>
+    <string name="profile_language_val_eng">English</string>
+    <string name="profile_security_header">Security &amp; Compliance</string>
+    <string name="profile_biometric_auth_title">Biometric Authentication</string>
+    <string name="profile_biometric_auth_desc">FaceID / TouchID session verification</string>
+    <string name="profile_privacy_standards_title">Data Privacy &amp; Safety Standards</string>
+    <string name="profile_privacy_standards_desc">ISO-9001 Citizen Emergency Protection</string>
+    <string name="profile_status_compliant">Compliant ✓</string>
+    <string name="profile_btn_logout">Log Out of Network</string>
+    <string name="profile_logout_confirm_title">Log Out of Network</string>
+    <string name="profile_logout_confirm_msg">Are you sure you want to disconnect your session from FIRST Emergency Response Network?</string>
+    <string name="profile_logout_btn_confirm">Log Out</string>
+    <string name="profile_btn_cancel">Cancel</string>
+    <string name="profile_btn_save">Save</string>
+    <string name="profile_lang_picker_title">Select Language / Pilih Bahasa</string>
+    <string name="profile_lang_changed_id">Language changed to Bahasa Indonesia</string>
+    <string name="profile_lang_changed_en">Language changed to English</string>
+    <string name="profile_state_active">Active</string>
+    <string name="profile_state_off">Off</string>
+    <string name="profile_state_available">Available &gt;</string>
+    <string name="profile_state_not_enrolled">Not enrolled &gt;</string>
+    <string name="profile_state_not_supported">Not supported &gt;</string>
+    <string name="profile_blood_format">Blood Type: %1$s • %2$s</string>
+    <string name="profile_seconds_format">%d Seconds &gt;</string>
+    <string name="profile_edit_dialog_title">Edit Safety Profile</string>
+    <string name="profile_edit_dialog_sub">Update your name, contact, and emergency medical records</string>
+    <string name="profile_edit_name_label">Full Name</string>
+    <string name="profile_edit_name_hint">Enter full name</string>
+    <string name="profile_edit_phone_label">Phone Number</string>
+    <string name="profile_edit_phone_hint">e.g. +62 812-3456-7890</string>
+    <string name="profile_edit_address_label">Home Address</string>
+    <string name="profile_edit_address_hint">e.g. 45 Sudirman St, Jakarta</string>
+    <string name="profile_edit_blood_label">Blood Type</string>
+    <string name="profile_edit_blood_hint">e.g. O+, A-, B+, AB+</string>
+    <string name="profile_edit_medical_label">Medical Conditions &amp; Allergies</string>
+    <string name="profile_edit_medical_hint">e.g. Asthmatic, Diabetic, Allergy to Penicillin</string>
+    <string name="profile_edit_btn_save">Save Changes</string>
+    <string name="profile_edit_btn_cancel">Cancel</string>
+    <string name="profile_edit_name_empty">Full name cannot be empty</string>
+    <string name="profile_edit_success">Safety profile updated successfully</string>
+
+    <!-- Home Screen -->
+    <string name="home_greeting_morning">Good morning</string>
+    <string name="home_greeting_afternoon">Good afternoon</string>
+    <string name="home_greeting_evening">Good evening</string>
+</resources>

@@ -1,0 +1,391 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_light">
+
+    <!-- Fullscreen MapLibre OpenStreetMap -->
+    <org.maplibre.android.maps.MapView
+        android:id="@+id/mapViewPicker"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- OpenStreetMap Attribution Badge -->
+    <TextView
+        android:id="@+id/tvOsmAttributionPicker"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_above="@+id/layoutBottomSheetLocation"
+        android:layout_alignParentStart="true"
+        android:layout_marginStart="16dp"
+        android:layout_marginBottom="12dp"
+        android:background="#80000000"
+        android:elevation="7dp"
+        android:paddingHorizontal="6dp"
+        android:paddingVertical="2dp"
+        android:text="© OpenStreetMap contributors"
+        android:textColor="#FFFFFF"
+        android:textSize="9.5sp" />
+
+    <!-- Map Fallback / Missing API Key Banner -->
+    <TextView
+        android:id="@+id/tvPickerMapFallback"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="80dp"
+        android:layout_marginHorizontal="16dp"
+        android:background="@drawable/bg_info_box_red"
+        android:elevation="6dp"
+        android:fontFamily="sans-serif-medium"
+        android:padding="12dp"
+        android:text="@string/picker_map_key_missing"
+        android:textColor="@color/emergency_red"
+        android:textSize="12sp"
+        android:visibility="gone" />
+
+    <!-- Fixed Center Pin View (Stay fixed in the center while user pans the map) -->
+    <ImageView
+        android:id="@+id/ivCenterPin"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_centerInParent="true"
+        android:contentDescription="Map Center Target"
+        android:src="@drawable/ic_center_pin" />
+
+    <!-- Floating Pin Hint (Disappears on first move) -->
+    <LinearLayout
+        android:id="@+id/layoutPinMoveHint"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_above="@+id/ivCenterPin"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="12dp"
+        android:background="@drawable/bg_pill_dark"
+        android:elevation="6dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="14dp"
+        android:paddingVertical="7dp">
+
+        <ImageView
+            android:layout_width="14dp"
+            android:layout_height="14dp"
+            android:contentDescription="Hint"
+            android:src="@drawable/ic_location_pin"
+            app:tint="@color/white" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:fontFamily="sans-serif-medium"
+            android:text="@string/picker_pin_hint"
+            android:textColor="@color/white"
+            android:textSize="11.5sp" />
+    </LinearLayout>
+
+    <!-- Top Floating Search Bar -->
+    <LinearLayout
+        android:id="@+id/layoutTopSearchBar"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="24dp"
+        android:background="@drawable/bg_rounded_card"
+        android:elevation="8dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="8dp">
+
+        <ImageView
+            android:id="@+id/btnPickerBack"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Back"
+            android:padding="8dp"
+            android:src="@drawable/ic_arrow_back"
+            app:tint="@color/text_primary" />
+
+        <EditText
+            android:id="@+id/etLocationSearch"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="4dp"
+            android:layout_weight="1"
+            android:background="@null"
+            android:fontFamily="sans-serif"
+            android:hint="@string/picker_search_hint"
+            android:imeOptions="actionSearch"
+            android:inputType="textPostalAddress"
+            android:maxLines="1"
+            android:textColor="@color/text_primary"
+            android:textColorHint="@color/text_muted"
+            android:textSize="13.5sp" />
+
+        <ImageView
+            android:id="@+id/btnPickerSearch"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Search"
+            android:padding="8dp"
+            android:src="@drawable/ic_search"
+            app:tint="@color/primary_blue" />
+    </LinearLayout>
+
+    <!-- Floating GPS Accuracy Chip -->
+    <TextView
+        android:id="@+id/tvPickerAccuracyChip"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/layoutTopSearchBar"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/bg_pill_blue"
+        android:elevation="6dp"
+        android:fontFamily="sans-serif-bold"
+        android:paddingHorizontal="10dp"
+        android:paddingVertical="4dp"
+        android:text="GPS Akurasi Tinggi (±3m)"
+        android:textColor="@color/primary_blue"
+        android:textSize="11sp" />
+
+    <!-- Floating My-Location Button -->
+    <FrameLayout
+        android:id="@+id/btnPickerMyLocationFab"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_above="@+id/layoutBottomSheetLocation"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="12dp"
+        android:background="@drawable/bg_avatar_circle"
+        android:clickable="true"
+        android:elevation="8dp"
+        android:focusable="true">
+
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_gravity="center"
+            android:contentDescription="My Location"
+            android:src="@drawable/ic_my_location" />
+    </FrameLayout>
+
+    <!-- Bottom Sheet / Confirmation Card -->
+    <LinearLayout
+        android:id="@+id/layoutBottomSheetLocation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:background="@drawable/bg_bottom_nav"
+        android:elevation="12dp"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Top Drag Pill Indicator -->
+        <View
+            android:layout_width="36dp"
+            android:layout_height="4dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/bg_indicator_inactive" />
+
+        <!-- Title & Accuracy -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="sans-serif-bold"
+                    android:text="@string/picker_sheet_title"
+                    android:textColor="@color/text_primary"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="1dp"
+                    android:fontFamily="sans-serif"
+                    android:text="@string/picker_sheet_sub"
+                    android:textColor="@color/text_muted"
+                    android:textSize="11sp" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvSheetAccuracyBadge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_pill_blue"
+                android:fontFamily="sans-serif-bold"
+                android:paddingHorizontal="8dp"
+                android:paddingVertical="3dp"
+                android:text="Akurasi Tinggi"
+                android:textColor="@color/primary_blue"
+                android:textSize="11sp" />
+        </LinearLayout>
+
+        <!-- Address Box Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_pill_blue"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:contentDescription="Pin"
+                    android:src="@drawable/ic_location_pin"
+                    app:tint="@color/primary_blue" />
+
+                <TextView
+                    android:id="@+id/tvSheetAddressTitle"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:layout_weight="1"
+                    android:fontFamily="sans-serif-bold"
+                    android:text="Memuat alamat..."
+                    android:textColor="@color/text_primary"
+                    android:textSize="13sp" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvSheetAddressSubtitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:fontFamily="sans-serif"
+                android:text=""
+                android:textColor="@color/text_secondary"
+                android:textSize="11.5sp"
+                android:visibility="gone" />
+
+            <!-- Landmark Line (Only shown when available) -->
+            <TextView
+                android:id="@+id/tvSheetLandmark"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:fontFamily="sans-serif-medium"
+                android:text=""
+                android:textColor="@color/primary_blue"
+                android:textSize="11sp"
+                android:visibility="gone" />
+
+            <!-- Coordinates Line -->
+            <TextView
+                android:id="@+id/tvSheetCoordinates"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:fontFamily="sans-serif"
+                android:text="Koordinat: -6.2088° S, 106.8456° E"
+                android:textColor="@color/text_muted"
+                android:textSize="10.5sp" />
+        </LinearLayout>
+
+        <!-- Access Note Input (Optional) -->
+        <EditText
+            android:id="@+id/etPickerAccessNote"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_rounded_input"
+            android:fontFamily="sans-serif"
+            android:hint="@string/picker_note_hint"
+            android:inputType="textCapSentences"
+            android:maxLines="1"
+            android:paddingHorizontal="12dp"
+            android:textColor="@color/text_primary"
+            android:textColorHint="@color/text_muted"
+            android:textSize="12sp" />
+
+        <!-- Two Buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:orientation="vertical">
+
+            <!-- Gunakan Lokasi Saya Button -->
+            <FrameLayout
+                android:id="@+id/btnPickerUseMyLocation"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:background="@drawable/bg_btn_secondary"
+                android:clickable="true"
+                android:focusable="true">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="16dp"
+                        android:layout_height="16dp"
+                        android:contentDescription="GPS"
+                        android:src="@drawable/ic_my_location"
+                        app:tint="@color/primary_blue" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:fontFamily="sans-serif-bold"
+                        android:text="@string/picker_btn_my_location"
+                        android:textColor="@color/primary_blue"
+                        android:textSize="13sp" />
+                </LinearLayout>
+            </FrameLayout>
+
+            <!-- Konfirmasi Lokasi Button -->
+            <FrameLayout
+                android:id="@+id/btnPickerConfirmLocation"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_btn_primary"
+                android:clickable="true"
+                android:focusable="true">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:fontFamily="sans-serif-bold"
+                    android:text="@string/picker_btn_confirm"
+                    android:textColor="@color/white"
+                    android:textSize="14sp" />
+            </FrameLayout>
+        </LinearLayout>
+
+    </LinearLayout>
+
+</RelativeLayout>

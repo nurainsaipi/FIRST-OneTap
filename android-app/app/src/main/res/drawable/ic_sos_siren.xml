@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Center siren light body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M16,36 h16 v4 h-16 Z M18,34 h12 c0,-8 -2,-16 -6,-16 c-4,0 -6,8 -6,16 Z" />
+    <!-- Radiating emergency rays -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M24,8 v4 M12,12 l3,3 M36,12 l-3,3 M8,24 h4 M36,24 h4" />
+</vector>

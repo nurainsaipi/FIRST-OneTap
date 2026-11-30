@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="28dp"
+    android:height="28dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Cloud with Lightning -->
+    <path
+        android:strokeColor="#059669"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M17.5,18 H9 A6,6 0 1,1 14.5,9.5 A4,4 0 1,1 17.5,18 Z" />
+    <path
+        android:strokeColor="#059669"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M13,11 L10.5,15 H13.5 L11,19" />
+</vector>
